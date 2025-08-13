@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOG-homepage</title>
+    <style>
+        html {
+            background-color: black;
+            background-image: url(images/meteore.jpg);
+            background-size: cover;
+            background-position: center;
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+        }
+        #welcome_msg {
+            position: relative;
+            color: green;
+            margin-top: 40px;
+            margin-bottom: 40px;
+            text-align: center;
+            font-family: "Silkscreen", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: bolder;
+            font-style: normal;
+            font-size: 4vh;
+            padding: 20px;
+            box-sizing: border-box;
+            z-index: 1;
+        }
+        #welcome_msg::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: url(images/retro space.jpg);
+            background-size: cover;
+            background-position: center;
+            filter: blur(3px);
+            z-index: -1;
+            opacity: 1;
+            pointer-events: none;
+        }
+        #main_msg {
+            text-align: center;
+            padding: 20px;
+            position: relative;
+            z-index: 0;
+        }
+        #main_msg::before {
+            content: "";
+            top: 0;
+            right: 0;
+            left: 0;
+            bottom: 0;
+            position: absolute;
+            background-blend-mode: difference;
+            filter: blur(8px);
+            z-index: -1;
+            pointer-events: none;
+            border-radius: 10px;
+        }
+        #main_msg p {
+            position: relative;
+            z-index: 1;
+        }
+        p {
+            font-family: "Londrina Sketch", sans-serif;
+            font-weight: 800;
+            font-style: normal;
+            font-size: 5vh;
+            color: red;
+            margin: 0;
+            padding: 10px;
+        }
+        button {
+            margin: 20px;
+            padding: 20px;
+            border: 3px solid red;
+            text-align: center;
+            font-family: "Silkscreen", sans-serif;
+            font-weight: 700;
+            font-style: normal;
+            color: brown;
+            background-color: transparent;
+            font-size: 3vh;
+            cursor: pointer;
+        }
+        button:hover {
+            opacity: 4;
+            color: brown;
+            background-color: black;
+        }
+        #buttons {
+            text-align: center;
+        }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Londrina+Sketch&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="welcome_msg">
+        <h1>welcome amigos!!</h1>
+    </div>
+    <div id="main_msg">
+        <p>Are you ready for the hunt??</p>
+        <p>If yes let's do this: HOP in and SignUP and in !</p>
+    </div>
+    <div id="buttons">
+        <button>Shall we !</button>
+    </div>
+</body>
+</html>
